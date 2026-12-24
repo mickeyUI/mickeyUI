@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="576" viewBox="0 0 768 576" role="img" aria-labelledby="title desc">
+  <title id="title">Skill radar</title>
+  <desc id="desc">Conservative self-assessment of seven software engineering skills on a five-point scale.</desc>
+  <rect x="1" y="1" width="766" height="574" rx="16" fill="#0d1523" stroke="#263449"/>
+  <g font-family="Arial, sans-serif" fill="#e5edf8">
+    <text x="38" y="43" font-size="19" font-weight="700">SKILL RADAR</text>
+    <text x="38" y="65" font-size="10" fill="#8192aa">Conservative self-assessment · 1–5 scale</text>
+  </g>
+  <g transform="translate(384 294)" fill="none" stroke="#34465f" stroke-width="1">
+    <polygon points="0,-188 147,-117 184,42 82,170 -82,170 -184,42 -147,-117"/>
+    <polygon points="0,-150 117,-94 147,34 66,136 -66,136 -147,34 -117,-94"/>
+    <polygon points="0,-113 88,-70 110,25 49,102 -49,102 -110,25 -88,-70"/>
+    <polygon points="0,-75 59,-47 74,17 33,68 -33,68 -74,17 -59,-47"/>
+    <polygon points="0,-38 29,-23 37,8 16,34 -16,34 -37,8 -29,-23"/>
+    <path d="M0 0V-188 M0 0L147 -117 M0 0L184 42 M0 0L82 170 M0 0L-82 170 M0 0L-184 42 M0 0L-147 -117"/>
+  </g>
+  <polygon points="384,177 472,224 494,319 430,389 342,382 281,317 311,235" fill="#4d94ff" fill-opacity=".22" stroke="#7fb0ff" stroke-width="3"/>
+  <g fill="#a9ccff" stroke="#0d1523" stroke-width="2">
+    <circle cx="384" cy="177" r="4"/><circle cx="472" cy="224" r="4"/><circle cx="494" cy="319" r="4"/><circle cx="430" cy="389" r="4"/><circle cx="342" cy="382" r="4"/><circle cx="281" cy="317" r="4"/><circle cx="311" cy="235" r="4"/>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#d7e2f0">
+    <text x="384" y="94" font-size="13" font-weight="700">Python</text><text x="384" y="112" font-size="10" fill="#8192aa">3.1 / 5</text>
+    <text x="566" y="178" font-size="13" font-weight="700">JavaScript / TypeScript</text><text x="566" y="196" font-size="10" fill="#8192aa">3.0 / 5</text>
+    <text x="574" y="378" font-size="13" font-weight="700">React / Next.js</text><text x="574" y="396" font-size="10" fill="#8192aa">3.0 / 5</text>
+    <text x="487" y="493" font-size="13" font-weight="700">FastAPI / Backend</text><text x="487" y="511" font-size="10" fill="#8192aa">2.8 / 5</text>
+    <text x="279" y="493" font-size="13" font-weight="700">AI / LLM Engineering</text><text x="279" y="511" font-size="10" fill="#8192aa">2.6 / 5</text>
+    <text x="194" y="378" font-size="13" font-weight="700">Database / Backend</text><text x="194" y="396" font-size="10" fill="#8192aa">2.8 / 5</text>
+    <text x="202" y="178" font-size="13" font-weight="700">Mobile Development</text><text x="202" y="196" font-size="10" fill="#8192aa">2.5 / 5</text>
+  </g>
+</svg>
