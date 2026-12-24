@@ -6,6 +6,11 @@
   <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMickeyUI%2FMickeyUI%2Fmain%2Fassets%2Fweekly-commits.json&style=for-the-badge" alt="Commits in the last seven days" />
 </div>
 
+## Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,react,nextjs,tailwind,nodejs,fastapi,java,cpp,rust,flutter,postgres,supabase,firebase,sqlite,git,github,linux&theme=dark&perline=9" alt="Technology skills" />
+</div>
 
 ## GitHub Analytics
 
