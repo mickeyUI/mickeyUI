@@ -6,30 +6,25 @@
   <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMickeyUI%2FMickeyUI%2Fmain%2Fassets%2Fweekly-commits.json&style=for-the-badge" alt="Commits in the last seven days" />
 </div>
 
-## Engineering Interests
 
-AI systems · Backend architecture · Cybersecurity · Developer tooling
 
 ## Technical Skills
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,react,nextjs,tailwind,nodejs,fastapi,java,cpp,rust,postgres,supabase,firebase,sqlite,git,github,linux&theme=dark&perline=9" alt="Technology skills" />
+  <img src="https://skillicons.dev/icons?i=py,js,ts,react,nextjs,tailwind,nodejs,fastapi,java,cpp,rust,postgres,supabase,firebase,sqlite,android,pytorch,tensorflow,git,github,linux&theme=dark&perline=9" alt="Technology skills" />
 </div>
 
 <div align="center">
-  <img src="assets/radar.svg" width="780" alt="Conservative skill radar chart" />
-  <sub>Conservative self-assessment · 1–5 scale</sub>
+  <img src="assets/radar.svg" width="780" alt="Technical skill proficiency radar chart" />
+  <sub>Self-assessed proficiency · 1–5 scale</sub>
 </div>
 
 ## GitHub Analytics
 
 <div align="center">
-  <img height="190" src="https://github-readme-stats.vercel.app/api?username=MickeyUI&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub statistics" />
   <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MickeyUI&layout=donut&theme=tokyonight&hide_border=true&border_radius=12" alt="Most-used languages" />
   <br />
   <img src="https://streak-stats.demolab.com/?user=MickeyUI&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub contribution streak" />
-  <br />
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MickeyUI&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
 </div>
 
 ## Profile Summary Cards
