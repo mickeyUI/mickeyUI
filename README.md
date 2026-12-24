@@ -7,18 +7,6 @@
 </div>
 
 
-
-## Technical Skills
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,react,nextjs,tailwind,nodejs,fastapi,java,cpp,rust,postgres,supabase,firebase,sqlite,android,pytorch,tensorflow,git,github,linux&theme=dark&perline=9" alt="Technology skills" />
-</div>
-
-<div align="center">
-  <img src="assets/radar.svg" width="780" alt="Technical skill proficiency radar chart" />
-  <sub>Self-assessed proficiency · 1–5 scale</sub>
-</div>
-
 ## GitHub Analytics
 
 <div align="center">
